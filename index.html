@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fixed Layout - CVM University</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Trebuchet MS', sans-serif;
+            background-color: #f5f7fa;
+        }
+
+        .container {
+            width: 1250px;
+            margin: 0 auto;
+        }
+
+        header {
+            height: 80px;
+            background-color: #2e8b57;
+            color: white;
+            margin-top: 20px;
+        }
+
+        .logo {
+            float: left;
+            height: 60px;
+            width: 60px;
+            margin: 10px 20px;
+            border-radius: 50%;
+            border: 2px solid #fff;
+            object-fit: cover;
+        }
+
+        .header-title {
+            line-height: 80px;
+            font-size: 28px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        nav {
+            height: 40px;
+            background-color: #f0c040;
+            color: #4b2e00;
+            text-align: center;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        nav ul li {
+            display: inline-block;
+            line-height: 40px;
+            padding: 0 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #4b2e00;
+            font-weight: bold;
+        }
+
+        main {
+            overflow: hidden;
+            margin-top: 10px;
+        }
+
+        aside {
+            width: 300px;
+            height: 330px;
+            background-color: #e6f2ff;
+            color: #003366;
+            float: left;
+            text-align: center;
+            margin-right: 20px;
+        }
+
+        aside p {
+            margin: 40px 0;
+        }
+
+        section {
+            width: 930px;
+            height: 330px;
+            background-color: #fff8dc;
+            color: #333;
+            float: left;
+            padding: 10px 20px;
+            box-sizing: border-box;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            height: 60px;
+            text-align: center;
+            line-height: 60px;
+            clear: both;
+            margin-top: 20px;
+        }
+
+        footer ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        footer li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <img src="image/cvmlogo.png" alt="Logo" class="logo">
+            <div class="header-title">THE CVM UNIVERSITY</div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="menu_pages/istar/istar.html">ISTAR</a></li>
+                <li><a href="menu_pages/semcom/semcom.html">SEMCOM</a></li>
+                <li><a href="menu_pages/mbit/mbit.html">MBIT</a></li>
+                <li><a href="menu_pages/adit/adit.html">ADIT</a></li>
+                <li><a href="menu_pages/nvpass/nvpass.html">NVPASS</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <aside>
+                <p>FACULTY OF SCIENCE</p>
+                <p>FACULTY OF ARTS</p>
+                <p>FACULTY OF COMMERCE</p>
+            </aside>
+
+            <section>
+                <p>CVM University, also known as Charutar Vidya Mandal University, is a private university located in
+                    Vallabh Vidyanagar, Gujarat, established in 2019. It's a multi-faculty institution focused on
+                    research
+                    and innovation, with a vision to be a center of educational excellence.</p>
+                <p>The university is recognized by the University Grants Commission (UGC) and offers a wide range of
+                    undergraduate, postgraduate, and doctoral programs across various disciplines.</p>
+                <p>It encompasses various faculties including Engineering & Technology, Commerce, Management & Law,
+                    Arts,
+                    Science, Pharmaceutical Science, Ayurvedic Science, Education, and Performing Arts.</p>
+                <p>CVM University emphasizes research and innovation as key components of its academic approach.</p>
+            </section>
+        </main>
+
+        <footer>
+            <ul>
+                <li>mobile: 98754321</li>
+                <li>insta: academy.responsive781</li>
+                <li>gmail: academi.responsive@gmail.com</li>
+            </ul>
+        </footer>
+    </div>
+</body>
+
+</html>

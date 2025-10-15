@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fixed Layout</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Trebuchet MS', sans-serif;
+            background-color: #f5f7fa;
+        }
+        a {
+            text-decoration: none;
+            font-size: 20px;
+        }
+        a:hover {
+            background-color: #333;
+            color: #fff;
+            border: 1px solid #444;
+            border-radius: 5px;
+            padding: 5px 10px;
+            transition: 0.2s;
+        }
+        .container {
+            width: 1250px;
+            margin: 0 auto;
+        }
+        header {
+            height: 80px;
+            background-color: #2e8b57;
+            color: white;
+            margin-top: 20px;
+        }
+        .logo {
+            float: left;
+            height: 60px;
+            width: 60px;
+            margin: 10px 20px;
+            border-radius: 50%;
+            border: 2px solid #fff;
+            object-fit: cover;
+        }
+        .header-title {
+            line-height: 80px;
+            font-size: 28px;
+            font-weight: bold;
+            text-align: center;
+        }
+        nav {
+            height: 40px;
+            background-color: #f0c040;
+            color: #4b2e00;
+            text-align: center;
+        }
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        nav ul li {
+            display: inline-block;
+            line-height: 40px;
+            padding: 0 25px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #4b2e00;
+            font-weight: bold;
+        }
+        main {
+            overflow: hidden;
+            margin-top: 10px;
+        }
+        aside {
+            width: 300px;
+            height: 330px;
+            background-color: #e6f2ff;
+            color: #003366;
+            float: left;
+            text-align: center;
+            margin-right: 20px;
+        }
+        aside p {
+            margin: 50px 0;
+        }
+        section {
+            width: 930px;
+            height: 330px;
+            background-color: #fff8dc;
+            color: #333;
+            float: left;
+            padding: 10px 20px;
+            box-sizing: border-box;
+        }
+        footer {
+            background-color: #333;
+            color: #fff;
+            height: 60px;
+            text-align: center;
+            line-height: 60px;
+            clear: both;
+            margin-top: 20px;
+        }
+        footer ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        footer li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+        iframe {
+            height: 400px;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="../../image/cvmlogo.png" alt="Logo" class="logo">
+            <div class="header-title">THE CVM UNIVERSITY</div>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="../istar/istar.html">ISTAR</a></li>
+                <li><a href="../semcom/semcom.html">SEMCOM</a></li>
+                <li><a href="../mbit/mbit.html">MBIT</a></li>
+                <li><a href="../adit/adit.html">ADIT</a></li>
+                <li><a href="../nvpass/nvpass.html">NVPASS</a></li>
+            </ul>
+        </nav>
+        <main>
+            <aside>
+                <p><a href="mca.html" target="frame_istar">MCA</a></p>
+                <p><a href="cs.html" target="frame_istar">CYBER SECURITY</a></p>
+                <p><a href="mscit.html" target="frame_istar">MSC-IT</a></p>
+            </aside>
+            <section>
+                <iframe src="" name="frame_istar" frameborder="0" style="width:90%;height:300px;"></iframe>
+            </section>
+        </main>
+        <footer>
+            <ul>
+                <li>mobile: 98754321</li>
+                <li>insta: academy.responsive781</li>
+                <li>gmail: academi.responsive@gmail.com</li>
+            </ul>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>fluid Layout</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Trebuchet MS', sans-serif;
+      background: #f5f7fa;
+    }
+
+    a {
+      text-decoration: none;
+      font-size: 20px;
+    }
+
+    a:hover {
+      background-color: #333;
+      color: #fff;
+      border: 1px solid #444;
+      border-radius: 5px;
+      padding: 5px 10px;
+      transition: 0.2s;
+    }
+
+    .container {
+      width: 98%;
+      max-width: 1250px;
+      margin: 0 auto;
+    }
+
+    header {
+      height: 80px;
+      background: #2e8b57;
+      color: white;
+      margin-top: 20px;
+      overflow: hidden;
+    }
+
+    .logo {
+      float: left;
+      height: 60px;
+      width: 60px;
+      margin: 10px 20px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      object-fit: cover;
+    }
+
+    .header-title {
+      float: left;
+      line-height: 80px;
+      font-size: 28px;
+      font-weight: bold;
+      text-align: center;
+      width: calc(100% - 100px);
+      color: white;
+    }
+
+    nav {
+      height: 40px;
+      background: #f0c040;
+      color: #4b2e00;
+      text-align: center;
+    }
+
+    nav ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    nav ul li {
+      display: inline-block;
+      line-height: 40px;
+      padding: 0 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #4b2e00;
+      font-weight: bold;
+    }
+
+    main {
+      display: flex;
+      margin-top: 10px;
+      min-height: 330px;
+    }
+
+    aside {
+      flex: 0 0 280px;
+      background: #e6f2ff;
+      color: #003366;
+      text-align: center;
+      padding-top: 40px;
+      margin-right: 20px;
+    }
+
+    section {
+      flex: 1;
+      background: #fff8dc;
+      color: #333;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    footer {
+      background: #333;
+      color: #fff;
+      height: 60px;
+      text-align: center;
+      line-height: 60px;
+      margin-top: 20px;
+    }
+
+    footer ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    footer li {
+      display: inline-block;
+      margin: 0 15px;
+    }
+
+    aside p {
+      margin: 40px 0;
+    }
+
+    /* Responsive design */
+    @media (max-width: 700px) {
+      main {
+        flex-direction: column;
+      }
+
+      aside {
+        flex: none;
+        margin: 0 0 10px 0;
+        width: 100%;
+        height: auto;
+      }
+
+      section {
+        width: 100%;
+      }
+
+      header,
+      nav {
+        text-align: center;
+      }
+
+      .logo,
+      .header-title {
+        float: none;
+        display: block;
+        margin: 10px auto;
+        width: auto;
+        line-height: normal;
+      }
+
+      nav ul li {
+        display: block;
+        padding: 10px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <img src="../../image/cvmlogo.png" alt="Logo" class="logo" />
+      <div class="header-title">THE CVM UNIVERSITY</div>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="../istar/istar.html">ISTAR</a></li>
+        <li><a href="../semcom/semcom.html">SEMCOM</a></li>
+        <li><a href="../mbit/mbit.html">MBIT</a></li>
+        <li><a href="../adit/adit.html">ADIT</a></li>
+        <li><a href="../nvpass/nvpass.html">NVPASS</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <aside>
+        <p><a href="bba_in_ec_db.html" target="frame_semcom">ECOMM. & DIGITAL BUSINESS </a></p>
+        <p><a href="diploma_in_ba_mis.html" target="frame_semcom">BA AND MIS</a></p>
+        <p><a href="mcom_in_ft.html" target="frame_semcom">FINANCIAL TECHNOLOGY</a></p>
+      </aside>
+
+      <section>
+        <iframe src="" name="frame_semcom" frameborder="0" style="width:90%;height:300px;"></iframe>
+      </section>
+    </main>
+
+    <footer>
+      <ul>
+        <li>mobile: 98754321</li>
+        <li>insta: academy.responsive781</li>
+        <li>gmail: academi.responsive@gmail.com</li>
+      </ul>
+    </footer>
+  </div>
+</body>
+
+</html>
